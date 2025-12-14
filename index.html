@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Centro Estético Yanyi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #faf7fa;
+    color: #333;
+}
+header {
+    background: linear-gradient(135deg,#c8a2c8,#b48bb4);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+header h1 { margin: 0; font-size: 38px; }
+.language button {
+    background: white;
+    border: none;
+    padding: 6px 12px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+nav {
+    background: #b48bb4;
+    padding: 12px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+.hero {
+    background-image: url("https://images.unsplash.com/photo-1556228578-0d85b1a4d571");
+    background-size: cover;
+    background-position: center;
+    padding: 110px 20px;
+    text-align: center;
+    color: white;
+}
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+h2 {
+    text-align: center;
+    color: #b48bb4;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.price { font-weight: bold; }
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 15px 18px;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+}
+footer {
+    background: #b48bb4;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+<script>
+function idioma(lang){
+document.querySelectorAll("[data-es]").forEach(e=>{
+e.innerHTML = lang==="es" ? e.dataset.es : e.dataset.cn;
+});
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<h1>Centro Estético Yanyi</h1>
+<p data-es="Belleza, bienestar y armonía" data-cn="美容 · 健康 · 和谐">Belleza, bienestar y armonía</p>
+<div class="language">
+<button onclick="idioma('es')">Español</button>
+<button onclick="idioma('cn')">中文</button>
+</div>
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#precios">Precios</a>
+<a href="#citas">Citas</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<div class="hero" id="inicio">
+<h2 data-es="Realza tu belleza natural" data-cn="展现你的自然之美">Realza tu belleza natural</h2>
+</div>
+
+<section id="servicios">
+<h2 data-es="Servicios" data-cn="服务项目">Servicios</h2>
+<div class="grid">
+<div class="card"><h3>Faciales</h3><p>Limpieza e hidratación</p></div>
+<div class="card"><h3>Corporales</h3><p>Masajes y reafirmantes</p></div>
+<div class="card"><h3>Depilación</h3><p>Cera profesional</p></div>
+<div class="card"><h3>Manicura</h3><p>Uñas perfectas</p></div>
+</div>
+</section>
+
+<section id="precios">
+<h2 data-es="Precios" data-cn="价格">Precios</h2>
+<div class="grid">
+<div class="card"><h3>Limpieza Facial</h3><p class="price">35 €</p></div>
+<div class="card"><h3>Masaje</h3><p class="price">40 €</p></div>
+<div class="card"><h3>Depilación</h3><p class="price">30 €</p></div>
+<div class="card"><h3>Manicura + Pedicura</h3><p class="price">45 €</p></div>
+</div>
+</section>
+
+<section id="citas">
+<h2 data-es="Reserva tu cita" data-cn="预约">Reserva tu cita</h2>
+<form>
+<input type="text" placeholder="Nombre">
+<input type="tel" placeholder="Teléfono">
+<input type="date">
+<button>Solicitar cita</button>
+</form>
+</section>
+
+<section id="contacto">
+<h2 data-es="Contacto" data-cn="联系我们">Contacto</h2>
+<p>📍 Calle Ejemplo 123</p>
+<p>📞 600 000 000</p>
+<p>📧 contacto@yanyi.com</p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/34600000000" target="_blank">💬</a>
+
+<footer>© 2025 Centro Estético Yanyi</footer>
+
+</body>
+</html>
